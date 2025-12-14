@@ -1,0 +1,7 @@
+{
+  "name": "Lumina Flashlight",
+  "description": "A powerful, responsive flashlight utility for Android and Web. Features camera torch toggle, screen light mode, SOS signaling, and strobe effects.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
